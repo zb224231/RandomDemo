@@ -25,6 +25,7 @@ public class HellowebApplication {
                 Thread.sleep(5 * 1000);
             } catch (InterruptedException e) {
                 System.out.println("收到了中断异常");
+
                 Thread.currentThread().interrupt();
                 break;
             }
